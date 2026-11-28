@@ -1,4 +1,4 @@
-<div align="center">
+<div align="left">
   <h1>Hi, I'm Vadim.</h1>
   <p>A little corner of the internet for the things I build.</p>
   <p>
