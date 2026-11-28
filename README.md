@@ -65,7 +65,7 @@ Experiments, small ideas and things I'm learning.
 | | Technologies |
 | :--- | :--- |
 | **Languages** | `TypeScript` `JavaScript` `Python` `C#` `SQL` |
-| **Frontend** | `React` `Next.js` `Tailwind CSS` `shadcn/ui` `Three.js` `Leaflet` |
+| **Frontend** | `React` `Next.js` `Tailwind CSS` `Three.js` |
 | **Mobile** | `React Native` `Expo` |
 | **Backend** | `Node.js` `NestJS` `FastAPI` |
 | **Data** | `PostgreSQL` `MongoDB` `SQLite` `Prisma` `Drizzle` |
