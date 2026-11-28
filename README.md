@@ -30,7 +30,9 @@
 
 <br>
 
-*Nothing here yet.*
+| Project | Description | Repository |
+| :--- | :--- | :--- |
+| **Gymlog** | A simple workout tracking mobile application | [Source](https://github.com/vadim-iv/gymlog) |
 
 </details>
 
