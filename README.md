@@ -33,6 +33,7 @@
 | Project | Description | Repository |
 | :--- | :--- | :--- |
 | **Gymlog** | A simple workout tracking mobile application | [Source](https://github.com/vadim-iv/gymlog) |
+| **NutriCompare** | A mobile app for scanning and comparing food products' nutritional values. | [Source](https://github.com/vadim-iv/nutricompare) |
 
 </details>
 
