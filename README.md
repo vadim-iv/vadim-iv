@@ -42,6 +42,8 @@
 
 <br>
 
+| Project | Description | Repository |
+| :--- | :--- | :--- |
 | **WinUI Calculator** | A modern Windows desktop calculator with standard and expression-based modes. | [Source](https://github.com/vadim-iv/winui-calculator) |
 
 </details>
