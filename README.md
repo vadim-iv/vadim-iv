@@ -48,8 +48,6 @@
 
 </details>
 
-<br>
-
 <details>
 <summary><strong>Machine Learning</strong></summary>
 
