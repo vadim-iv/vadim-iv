@@ -12,7 +12,7 @@
 
 ## Projects
 
-<details open>
+<details>
 <summary><strong>Web Applications</strong></summary>
 
 <br>
@@ -55,6 +55,7 @@
 
 | Project | Description | Repository |
 | :--- | :--- | :--- |
+| **BookingPredict** | A machine learning project for predicting hotel reservation cancellations. | [Source](https://github.com/vadim-iv/booking-predict) |
 
 </details>
 
