@@ -50,6 +50,18 @@
 
 <br>
 
+<details>
+<summary><strong>Machine Learning</strong></summary>
+
+<br>
+
+| Project | Description | Repository |
+| :--- | :--- | :--- |
+
+</details>
+
+<br>
+
 ## Playground
 
 Experiments, small ideas and things I'm learning.
